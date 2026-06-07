@@ -1,0 +1,12 @@
+name = "pocket-option-otc-bot"
+main = "index.ts"
+compatibility_date = "2023-12-01"
+
+[vars]
+# NEVER hardcode secrets like TELEGRAM_BOT_TOKEN here.
+# Add secrets using Cloudflare Dashboard or: wrangler secret put TELEGRAM_BOT_TOKEN
+ADMIN_USER_ID = ""
+
+[[kv_namespaces]]
+binding = "SESSIONS_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"

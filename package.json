@@ -1,0 +1,9 @@
+{
+  "name": "pocket-option-otc-bot",
+  "version": "1.0.0",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@cloudflare/workers-types": "^4.20231218.0",
+    "wrangler": "^3.0.0"
+  }
+}
